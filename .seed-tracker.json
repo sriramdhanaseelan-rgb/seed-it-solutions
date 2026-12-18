@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
       "lastSolvedAt": "2026-12-18T17:22:42.454Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T17:22:48.640Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T17:22:42.454Z"
+  "lastSynced": "2026-12-18T17:22:48.640Z"
 }
