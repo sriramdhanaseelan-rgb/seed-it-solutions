@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
       "lastSolvedAt": "2026-12-18T01:04:52.005Z"
+    },
+    "Q0.2": {
+      "questionId": "Q0.2",
+      "title": "Print Newline Escape Sequence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.2-print-newline-escape-sequence",
+      "lastSolvedAt": "2026-12-18T01:04:58.573Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T01:04:52.005Z"
+  "lastSynced": "2026-12-18T01:04:58.573Z"
 }
