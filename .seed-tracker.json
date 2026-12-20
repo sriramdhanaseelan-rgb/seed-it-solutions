@@ -169,8 +169,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
       "lastSolvedAt": "2026-12-20T02:30:27.022Z"
+    },
+    "Q0.48": {
+      "questionId": "Q0.48",
+      "title": "Simple Arithmetic Expression Evaluator",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
+      "lastSolvedAt": "2026-12-20T02:30:53.076Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-20T02:30:33.324Z"
+  "lastSynced": "2026-12-20T02:30:53.077Z"
 }
